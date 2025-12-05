@@ -1,6 +1,6 @@
 const { test, expect } = require("@playwright/test")
 
-// npx playwright test 9_fileupload.spec.js --headed --project=chrome
+// npx playwright test 9_fileupload.spec.js --headed 
 
 test('File Upload Test', async ({ page }) => {
 

@@ -10,7 +10,7 @@ test('Handle Iframe Test', async ({ browser }) => {
     const page = await context.newPage();
 
     // Navigating to the login page
-    await page.goto('https://freelence-learn-automation.vercel.app/login');
+    await page.goto('https://freelance-learn-automation.vercel.app/login');
 
     // Clicking on the Facebook login link which opens a new window
     const [newPage] = await Promise.all([

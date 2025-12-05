@@ -39,7 +39,7 @@ test("My Fifth Test", async function ({ page }) {
 });
 
 // Test 6: Incorrect substring check (this will fail because "Rohan Panchal" does include "Panchal")
-test("My Sixth Test", async function ({ page }) {
+test.skip("My Sixth Test", async function ({ page }) {
     // Expecting the string "Rohan Panchal" to NOT include the substring "Panchal" (which is incorrect)
     expect("Rohan Panchal".includes("Panchal")).toBeFalsy();
 });
